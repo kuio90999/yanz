@@ -4,9 +4,9 @@ import os
 KEYWORDS = [
     "机械工程师",
     "机械设计",
-    "设备工程师",
+    "设备设备",
     "工程造价",
-    "土建造价工程师",
+    "土建造价",
 ]
 
 # 目标城市 (Boss直聘城市编码)
@@ -24,9 +24,9 @@ MAX_EXPERIENCE_YEARS = 5
 # 邮件配置（从环境变量读取）
 SMTP_HOST = "smtp.163.com"
 SMTP_PORT = 465
-SMTP_USER = os.environ.get("SMTP_USER", "")
-SMTP_PASS = os.environ.get("SMTP_PASS", "")  # 163邮箱的授权码
-MAIL_TO = os.environ.get("MAIL_TO", "woaitomato2@163.com")
+SMTP_USER = "woaitomato2@163.com"
+SMTP_PASS = "ZTRym353NgAavVJg"
+MAIL_TO = "woaitomato2@163.com"
 
 # Boss直聘搜索 URL 模板
 SEARCH_URL_TEMPLATE = "https://www.zhipin.com/web/geek/job?query={keyword}&city={city_code}"
